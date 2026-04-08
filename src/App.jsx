@@ -15,7 +15,6 @@ const fetchFriends = async() =>{
   return res.json();
 }
 
-
 function App() {
   const friendsPromise =fetchFriends();
   function handleClick(){
